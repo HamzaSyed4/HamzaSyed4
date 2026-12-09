@@ -1,26 +1,33 @@
-# Hi, I'm Hamza 👋  
+# Hi, I'm Hamza Syed
 
-📊 Graduate student @ Georgia Tech (OMSA Program)  
-🔐 Manager of Screening Operations at the Airport 
-💻 Interested in Data Science, Optimization, and Simulations
+Analytics professional pursuing an M.Sc. in Analytics at Georgia Tech (expected May 2027), with a B.S. in Biology and Psychology from the University of Toronto (2023). I turn operational, sales, and service-delivery data into dashboards, KPI reporting, and data-driven recommendations.
 
----
+## Experience
 
-### Featured Projects
-- **PCA Food Consumption Analysis** – Using R and PCA to find dietary patterns across Europe  - Completed as part of ISYE 6501: Intro to Analytics Modeling @ Georgia Tech.
-- **Airport Screening Simulation** – Arena simulation of checkpoint workflows - Completed as part of ISYE 6740: Computational Data Analysis / Machine Learning @ Georgia Tech.
-- **Credit Data Classification** – Logistic regression & SVM models on credit datasets - Completed as part of ISYE 6740: Computational Data Analysis / Machine Learning @ Georgia Tech.
-- **AdaBoost on Handwritten Digits (2 vs 6)** – Implemented AdaBoost with decision stumps on the MNIST dataset to classify digits 2 and 6 - Completed as part of ISYE 6740: Computational Data Analysis / Machine Learning @ Georgia Tech.  
-- **Exponential Smoothing on Atlanta Temperatures** – Applied exponential smoothing to 20 years of daily high temperature data to analyze shifting seasonal patterns - Completed as part of ISYE 6501: Intro to Analytics Modeling @ Georgia Tech.  
+- **GardaWorld**, Operations Management & Analyst (May 2024 - Sep 2026)
+- **Dollar Power**, Business Operations & Analytics (Jan 2024 - Dec 2024)
+- **CareKW**, Operations Manager (Aug 2023 - Dec 2023)
+- **Wrights Resumes Inc.**, Technical Intern (Aug 2022 - Aug 2023)
+- **Pace Child & Family Wellness Centre**, IT Co-Ordinator (Apr 2022 - Aug 2022)
 
+## Projects
 
----
+- [**BrewLens**](https://github.com/HamzaSyed4/BrewLens): aspect-based sentiment analysis of 151K Yelp coffee shop reviews with BERTopic, RoBERTa, and a Power BI dashboard for personalized rankings (group project).
+- [**Airport-Absenteeism-Bayesian**](https://github.com/HamzaSyed4/Airport-Absenteeism-Bayesian): Bayesian Poisson regression of airport screening officer absenteeism using PyMC and ArviZ on simulated data.
+- [**Airport-Staffing-Forecast**](https://github.com/HamzaSyed4/Airport-Staffing-Forecast): forecasting daily airport screening officer absences with XGBoost vs a naive baseline on simulated staffing data, where XGBoost roughly matched the baseline.
+- [**Yahtzee-Game-Monte-Carlo-Simulation**](https://github.com/HamzaSyed4/Yahtzee-Game-Monte-Carlo-Simulation): Monte Carlo simulation comparing three Yahtzee strategies over 20,000 games each.
 
-### 🛠️ Skills & Tools
-- **Languages**: Python, R, SQL  
-- **Libraries**: Pandas, scikit-learn, ggplot2, Kernlab, KNN  
-- **Other**: Arena Simulation, Excel/Google Sheets automation  
+## Skills
 
----
+- **Programming and analytics:** Python (pandas, scikit-learn, NumPy), SQL, R, MATLAB, statistical modeling, regression, forecasting
+- **Data and BI:** Power BI, Tableau, Excel, data cleaning, EDA, ETL, dashboard development, data visualization, KPI reporting
+- **From my projects:** BERTopic, RoBERTa, PyMC, ArviZ, XGBoost, Monte Carlo simulation
 
-✨ *Currently building my portfolio and adding more projects soon!*  
+## Certifications
+
+Oracle Cloud Infrastructure (OCI) Foundations Associate | Oracle NetSuite SuiteFoundation | CompTIA Security+ (in progress)
+
+## Contact
+
+- Email: [syed2hamza12@gmail.com](mailto:syed2hamza12@gmail.com)
+- LinkedIn: [linkedin.com/in/hamzasyed4](https://www.linkedin.com/in/hamzasyed4/)
